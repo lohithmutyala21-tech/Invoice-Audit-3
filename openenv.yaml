@@ -1,0 +1,16 @@
+name: invoice-expense-audit
+version: "1.0"
+description: "Realistic invoice auditing environment where an agent handles missing info, total checks, and fraud detection."
+maintainer: "Team"
+api_port: 8000
+entrypoint: "server/main.py"
+tasks:
+  - id: "task_1"
+    description: "Missing Fields Completion: Request missing vendor GST number or date, or correct it."
+    difficulty: "easy"
+  - id: "task_2"
+    description: "Tax + Total Validation: Agent must detect mismatch in GST/totals and correct or reject."
+    difficulty: "medium"
+  - id: "task_3"
+    description: "Fraud / Duplicate Detection: Identify identical/almost identical previous invoices and reject."
+    difficulty: "hard"
